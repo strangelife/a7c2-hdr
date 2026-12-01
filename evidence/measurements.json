@@ -1,0 +1,125 @@
+{
+  "as_of": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "record_kind": "Selected fields from existing local records; no new camera experiment",
+  "latest_successful_camera_task": {
+    "source": "hdr-playback-pair-20261201/read-job-20261201-204015/hdr-last-result.json",
+    "collected_local": "2026-12-01 20:40:15",
+    "output_basename": "HDR03311",
+    "frame_count": 3,
+    "counters": {
+      "status": 0,
+      "alignment_enabled": true,
+      "worker_stats_received": true,
+      "worker_timing_ms": {
+        "alignment": 7101.101,
+        "deghost": 11424.727,
+        "merge_write": 10420.011,
+        "finalize": 178.055,
+        "total": 29148.783
+      },
+      "child_wall_ms": 29951.004,
+      "module_ms": 30178.454,
+      "read_bytes": 205202930,
+      "read_calls": 499,
+      "write_bytes": 131525437,
+      "write_calls": 120,
+      "native_read_ms": 1201.074,
+      "native_write_ms": 1892.114,
+      "shared_raw_calls": 710,
+      "cache_span_hits": 533,
+      "cached_bytes": 203485184,
+      "resident_full_files": false,
+      "dmm_capacity": 608174080,
+      "child_gone": 1,
+      "hello": 1,
+      "goodbye": 1,
+      "exit_code": -1,
+      "shared_fd_active": 0,
+      "dmm_release": 0,
+      "dmm_active_handle": 0,
+      "dmm_present_after": 0
+    },
+    "scope": "Cache baseline; a single camera run, not a controlled A/B benchmark"
+  },
+  "previous_different_capture": {
+    "source": "hdr-playback-pair-20261201/read-job-20261201-201924/hdr-last-result.json",
+    "counters": {
+      "input_count": 3,
+      "status": -326,
+      "module_ms": 29490.662,
+      "read_bytes": 740743050,
+      "read_calls": 7617,
+      "native_read_ms": 8092.614
+    },
+    "qualification": "Different frames, registration failure; do not infer same-input speedup"
+  },
+  "historical_dng_only_camera": {
+    "source": "hdr-arw-dng-only-20261130/results-summary.json",
+    "alignment": false,
+    "algorithm": "Historical pre-darktable/pre-patch implementation",
+    "full_raw_readback": false,
+    "cases": [
+      {
+        "frames": 3,
+        "internal_s": 6.568304,
+        "module_s": 7.5614,
+        "old_internal_s": 11.155312,
+        "old_module_s": 12.147489,
+        "file_bytes": 131320196,
+        "small_previews_identical_FNV64": true,
+        "sparse_RAW_samples_identical_FNV64": true
+      },
+      {
+        "frames": 9,
+        "internal_s": 13.123681000000001,
+        "module_s": 14.267835999999999,
+        "old_internal_s": 14.078104,
+        "old_module_s": 15.301512,
+        "file_bytes": 131281856,
+        "small_previews_identical_FNV64": true,
+        "sparse_RAW_samples_identical_FNV64": true
+      }
+    ]
+  },
+  "offline_cache_image_comparison": {
+    "source": "hdr-cache-shared-20261201/real-test/comparison.json",
+    "platform": "Windows PC",
+    "baseline_dng_sha256": "7d9b746b19a5703eb03b16fa0f1532ef6da89a280923e97ae72ce4c153b11caf",
+    "candidate_dng_sha256": "7d9b746b19a5703eb03b16fa0f1532ef6da89a280923e97ae72ce4c153b11caf",
+    "raw_cache_hits": 6590,
+    "raw_cache_fills": 710
+  },
+  "pc_timings": [
+    {
+      "source": "hdr-highlights-20261201/timing-comparison.json",
+      "platform": "Windows PC, not camera timing",
+      "median_total_ms": {
+        "off": 816.947,
+        "lch": 864.654
+      },
+      "runs_per_mode": {
+        "off": 5,
+        "lch": 5
+      }
+    },
+    {
+      "source": "hdr-luminance-20261201/timing-comparison.json",
+      "platform": "Windows PC, not camera timing",
+      "median_total_ms": {
+        "off": 890.801,
+        "patch": 1557.605
+      },
+      "runs_per_mode": {
+        "off": 5,
+        "patch": 5
+      }
+    }
+  ],
+  "scope": {
+    "description": "RAW cache and shared-channel version documented on 2026-12-01",
+    "baseline": "RAW cache and shared-channel version with the original HDR master switch",
+    "latest_camera_evidence_collected_local": "2026-12-01 20:40:15",
+    "timezone": "Asia/Shanghai"
+  }
+}

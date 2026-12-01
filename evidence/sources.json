@@ -1,0 +1,140 @@
+{
+  "as_of": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "paths_relative_to": "research workspace, not this documentation package",
+  "original_files_included": false,
+  "sources": [
+    {
+      "id": "hdr-arw-dng-only-20261130/results-summary.json",
+      "sha256": "a058f65d2f9fa4653b1c3dd6506970a666c538dbafe97dba5e8bff324bfd1f0b",
+      "bytes": 3651,
+      "supports": "Historical 3/9-frame camera timing and sparse image checks"
+    },
+    {
+      "id": "hdr-arw-dng-only-20261130/HDR合成当前结果_修改方法与hdr-arw说明_20261130.md",
+      "sha256": "6ce279dd33a6684c047565762404e4a6eebf91405e9476f8fe105707956c48de",
+      "bytes": 21109,
+      "supports": "Historical configuration and timing scope"
+    },
+    {
+      "id": "hdr-playback-pair-20261201/read-job-20261201-204015/hdr-last-result.json",
+      "sha256": "d9422f837dd70972195269705175d235bd95b0d2ef6631b3ab90ae0fcec31793",
+      "bytes": 1895,
+      "supports": "Latest successful cached 3-frame task, I/O and cleanup"
+    },
+    {
+      "id": "hdr-playback-pair-20261201/read-job-20261201-204015/readback.json",
+      "sha256": "2de71081c6011b5a7a4812721ca06a82b37cbf62bbb523340953e3e40d36743e",
+      "bytes": 457,
+      "supports": "Readback identity of task log and SD service"
+    },
+    {
+      "id": "hdr-playback-pair-20261201/read-job-20261201-204015/timing-analysis.json",
+      "sha256": "e7d5133ad48d17cb63cf8b20cefef639cef233033290414eaeb7f1ead57dd8f6",
+      "bytes": 1131,
+      "supports": "Different-capture comparison qualification"
+    },
+    {
+      "id": "hdr-playback-pair-20261201/read-job-20261201-201924/hdr-last-result.json",
+      "sha256": "6b9bd04159f43a35a08c8bae337b08e7a86e3b4f6a71e8f78d7bd88a54d17936",
+      "bytes": 1562,
+      "supports": "Previous long-name task with status -326"
+    },
+    {
+      "id": "hdr-playback-recheck-20261201/findings.md",
+      "sha256": "4f28e60fa295b987932d7c1cae04a77c474614a3586cd3cf5aa937bb63d5e968",
+      "bytes": 3354,
+      "supports": "JPEG parsing, DCF analysis and historical user playback confirmation"
+    },
+    {
+      "id": "hdr-cache-shared-20261201/README.md",
+      "sha256": "71184e6faa24a087fe50e9396b4fe1f87cb2180e841692aefba0325092eb609a",
+      "bytes": 3621,
+      "supports": "Cache implementation and earlier status, superseded in part by task log"
+    },
+    {
+      "id": "hdr-cache-shared-20261201/real-test/comparison.json",
+      "sha256": "16628567d29487fc90ebf7f61ea86daff6eb2d577e472b44a6625707e49b4c51",
+      "bytes": 4660,
+      "supports": "Offline identical-DNG comparison"
+    },
+    {
+      "id": "hdr-appfw-batch-20261130/processing-verification.json",
+      "sha256": "9663de5afe418b671f9079c3c824c9278338695c94cc4ef74f588e4327912bc0",
+      "bytes": 1634,
+      "supports": "Automatic entry RAW-only/uncompressed gate, group identity, frame counts"
+    },
+    {
+      "id": "hdr-darktable-20261201/修改与验证说明.txt",
+      "sha256": "4c173ea9c05d0dfd0be4ef8ef30957152dacd690f2cf2f4131ffb5e571193b7e",
+      "bytes": 5140,
+      "supports": "Fusion rules, upstream blob and offline tests"
+    },
+    {
+      "id": "hdr-highlights-20261201/修改与耗时说明.txt",
+      "sha256": "c77d9434dbbb79e5c17d07a6f3aaf23ec50b997c4e1844fe7bf7192935f0dabc",
+      "bytes": 3932,
+      "supports": "LCh algorithm, local adaptations and limitations"
+    },
+    {
+      "id": "hdr-highlights-20261201/timing-comparison.json",
+      "sha256": "ee55897be02752c426af9ddb772cbfc770d961d6b3f90a4a5d2f8348ee6d176b",
+      "bytes": 1170,
+      "supports": "PC-only highlighter paired timing"
+    },
+    {
+      "id": "hdr-luminance-20261201/修改与验证说明.txt",
+      "sha256": "3b5f3bfbd1f27c7cf2e0fa6857acbbc6d5dab9e864c9add8b9997ac310ddec72",
+      "bytes": 5285,
+      "supports": "Patch deghost algorithm, memory and limits"
+    },
+    {
+      "id": "hdr-luminance-20261201/timing-comparison.json",
+      "sha256": "a7da6d985db36948eb074216aaec5151d778677d78ea115ac2eb1972cff2329d",
+      "bytes": 1594,
+      "supports": "PC-only deghost paired timing"
+    },
+    {
+      "id": "hdr-quality-review-20261201/review.txt",
+      "sha256": "18d736db39280e6d8df0db39b856abe7d97645a00ad8e0230d97d2e7e6042520",
+      "bytes": 5825,
+      "supports": "Alignment and preview quality limitations"
+    },
+    {
+      "id": "hdr-private-menu-20261128/修改说明.txt",
+      "sha256": "2125b269f8679e62eecf2aa3c047246404af6e3415fccc3cc028b18e58604386",
+      "bytes": 3162,
+      "supports": "Private HDR main switch and original menu design"
+    },
+    {
+      "id": "hdr-runtime-20261116/README.md",
+      "sha256": "1d52bac61572e27296c8679b53ec81330c01dce92d26f37f7357ac3a9507b8ce",
+      "bytes": 32529,
+      "supports": "Generic core input formats and CLI semantics; early deployment statements superseded"
+    },
+    {
+      "id": "a7c2-flash-sync/LICENSE",
+      "sha256": "7a9bb885bb1ed43d746d847cf4b60547e2b785032e3b2ddc7a92e1e09b003563",
+      "bytes": 3003,
+      "supports": "Existing workspace noncommercial license adapted for this documentation package"
+    },
+    {
+      "id": "hdr-cache-shared-20261201/src/path_request.h",
+      "sha256": "7b82f732a50e7ba1a1dd96ee3ab22c284a336525fcf27aafb1f442f62e88273b",
+      "bytes": 3005,
+      "supports": "Cache-version dynamic protocol accepts only 3,5,7,9 frames"
+    },
+    {
+      "id": "a7c2-flash-sync/docs/notices.md",
+      "sha256": "0d427ca488485fffef26eed0d98072a14441e0fe03bf60b1809ac9ca8dd06d57",
+      "bytes": 5185,
+      "supports": "Existing project disclaimer reused with the historical results paragraph adapted to HDR"
+    }
+  ],
+  "scope": {
+    "description": "RAW cache and shared-channel version documented on 2026-12-01",
+    "baseline": "RAW cache and shared-channel version with the original HDR master switch",
+    "latest_camera_evidence_collected_local": "2026-12-01 20:40:15",
+    "timezone": "Asia/Shanghai"
+  }
+}

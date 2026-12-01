@@ -1,0 +1,26 @@
+A7C2 HDR 文档来源说明
+
+本包只发布研究说明及选择性脱敏数据，不包含 Sony 固件、照片、SDK、
+驱动、设备连接工具、第三方完整程序或二进制。
+Sony、α 及相关名称和商标属于其权利人。本项目为独立研究，
+不表示 Sony 或下列上游项目参与、授权、推荐或提供保证。
+
+本地研究引用的上游实现：
+
+1. darktable release-5.6.2：RAW HDR 融合数学规则。
+   https://github.com/darktable-org/darktable/blob/release-5.6.2/src/control/jobs/control_jobs.c#L448-L688
+   文件 blob：b24fd1aa8fcb2d6cf5c93adcc264bb2ffee885e5
+
+2. darktable release-5.6.2：LCh 高光处理参考。
+   https://github.com/darktable-org/darktable/blob/release-5.6.2/src/iop/hlreconstruct/lch.c
+   文件 blob：c48534785541bc320a22241f1f190595bbddc21f
+
+3. Luminance HDR release/3.0.0：运动分析与可靠来源帧思路。
+   https://github.com/LuminanceHDR/LuminanceHDR/blob/release/3.0.0/src/HdrWizard/AutoAntighosting.cpp
+   文件 blob：0c992bb9cfaf96c2c82fc4a17b6356ad4aaadcc5
+   https://github.com/LuminanceHDR/LuminanceHDR/blob/release/3.0.0/src/HdrWizard/HdrCreationManager.cpp
+   文件 blob：54d4117e39da20da3aa09cffb80a9e6f1f8d629f
+
+以上标识来自本地研究记录。文档描述的是采用相关思想的 Bayer 条带
+适配实现，不承诺与上游输出等价，也不对第三方代码重新授权。
+若后续发布实现源码，应另行核对实际代码来源及适用的第三方许可。
