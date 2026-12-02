@@ -1,0 +1,44 @@
+{
+  "model": "ILCE-7CM2",
+  "firmware": "2.01",
+  "version": "2026-12-01 RAW cache and shared channel",
+  "camera_reference": "hdr-cache-shared-20261201/install/current-manifest-verification.json",
+  "files": [
+    {
+      "path": "usr/bin/hdr/hdr-arw",
+      "bytes": 714736,
+      "sha256": "d69e814e19e57dd0a6f5c0aa31e9bf1ac0d50c6202d87fd1ff97b3c03fd2eaec",
+      "source": "hdr-cache-shared-20261201/candidate/usr/bin/hdr/hdr-arw"
+    },
+    {
+      "path": "usr/lib/appFw.so",
+      "bytes": 99960744,
+      "sha256": "3fd3fc75e23ce34a6ba5b7e4acc72b06271e3a6e06d09847ba99c35655e05a81",
+      "source": "hdr-exit-ui-fix-20261130/candidate/appFw.so"
+    },
+    {
+      "path": "usr/lib/hdr/hdr-file-bridge.so",
+      "bytes": 60224,
+      "sha256": "c0acc2bba99733793851da712e0b91da112fc98f5aaf4279355a0c7ae5361d8f",
+      "source": "hdr-cache-shared-20261201/candidate/usr/lib/hdr/hdr-file-bridge.so"
+    },
+    {
+      "path": "usr/lib/hdr/hdr-launch.so",
+      "bytes": 49704,
+      "sha256": "8f0499b4caa54a519da5e821baa5fcc8190ea86a370d52b64fff633dfbcd5342",
+      "source": "hdr-count-fix-20261130/candidate/hdr-launch.so"
+    },
+    {
+      "path": "usr/lib/hdr/sd-server.so",
+      "bytes": 195800,
+      "sha256": "60b1767a05af55f90ea98b609243e6c313c22c83fd63415c7e41ddef63757afe",
+      "source": "hdr-cache-shared-20261201/candidate/usr/lib/hdr/sd-server.so"
+    },
+    {
+      "path": "usr/share/app/string_simplifiedchinese_f.uxc",
+      "bytes": 125964,
+      "sha256": "7ef31606e349beade1062c7af025ab5c30e30b80f30676bb892b7ff23a5b8f7f",
+      "source": "hdr-camera-deploy-20261130/candidate/usr/share/app/string_simplifiedchinese_f.uxc"
+    }
+  ]
+}
