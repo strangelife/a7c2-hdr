@@ -11,12 +11,6 @@
       "source": "hdr-cache-shared-20261201/candidate/usr/bin/hdr/hdr-arw"
     },
     {
-      "path": "usr/lib/appFw.so",
-      "bytes": 99960744,
-      "sha256": "3fd3fc75e23ce34a6ba5b7e4acc72b06271e3a6e06d09847ba99c35655e05a81",
-      "source": "hdr-exit-ui-fix-20261130/candidate/appFw.so"
-    },
-    {
       "path": "usr/lib/hdr/hdr-file-bridge.so",
       "bytes": 60224,
       "sha256": "c0acc2bba99733793851da712e0b91da112fc98f5aaf4279355a0c7ae5361d8f",
@@ -40,5 +34,12 @@
       "sha256": "7ef31606e349beade1062c7af025ab5c30e30b80f30676bb892b7ff23a5b8f7f",
       "source": "hdr-camera-deploy-20261130/candidate/usr/share/app/string_simplifiedchinese_f.uxc"
     }
-  ]
+  ],
+  "appfw_reference": {
+    "path": "usr/lib/appFw.so",
+    "bytes": 99960744,
+    "sha256": "3fd3fc75e23ce34a6ba5b7e4acc72b06271e3a6e06d09847ba99c35655e05a81",
+    "documentation": "appfw-changes.md",
+    "byte_differences": "appfw-delta.json"
+  }
 }

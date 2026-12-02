@@ -24,7 +24,7 @@ flowchart TD
 
 | 组件 | 位置或作用 |
 | --- | --- |
-| `appFw.so` 修改 | 原有私有 HDR 总开关、阶段曝光组识别、门控与 UI 任务绑定 |
+| [`appFw.so` 修改](../versions/2026-12-01-cache-shared/appfw-changes.md) | 原有私有 HDR 总开关、阶段曝光组识别、门控与 UI 任务绑定 |
 | 简体中文 UXC 资源 | 菜单标题与界面文字 |
 | `hdr-launch.so` | 接收已确认照片组，启动一次机内任务 |
 | `sd-server.so` | 在 AP 内调用 Sony 原生 Fsys，管理输入、输出、DMM、登记与子进程生命周期 |

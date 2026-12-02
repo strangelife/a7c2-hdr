@@ -1,0 +1,1141 @@
+{
+  "model": "ILCE-7CM2",
+  "firmware": "2.01",
+  "file": "/usr/lib/appFw.so",
+  "file_bytes": 99960744,
+  "baseline_sha256": "c57b9830ceede99a0fc2ad52540df1df05ea26b3c0480e8425646a6d52eadc9b",
+  "baseline": "camera backup before HDR changes",
+  "result_sha256": "3fd3fc75e23ce34a6ba5b7e4acc72b06271e3a6e06d09847ba99c35655e05a81",
+  "changed_bytes": 1744,
+  "range_count": 188,
+  "ranges": [
+    {
+      "file_offset": "0x60",
+      "length_bytes": 2,
+      "before_hex": "ff6c",
+      "after_hex": "4074"
+    },
+    {
+      "file_offset": "0x68",
+      "length_bytes": 2,
+      "before_hex": "ff6c",
+      "after_hex": "4074"
+    },
+    {
+      "file_offset": "0xa0",
+      "length_bytes": 2,
+      "before_hex": "b8a5",
+      "after_hex": "48a6"
+    },
+    {
+      "file_offset": "0xe0fab0",
+      "length_bytes": 4,
+      "before_hex": "00bcbc01",
+      "after_hex": "a06d1a05"
+    },
+    {
+      "file_offset": "0xe0fae0",
+      "length_bytes": 4,
+      "before_hex": "c8bbbc01",
+      "after_hex": "a06d1a05"
+    },
+    {
+      "file_offset": "0xe31e30",
+      "length_bytes": 4,
+      "before_hex": "38bcbc01",
+      "after_hex": "006d1a05"
+    },
+    {
+      "file_offset": "0xe31e48",
+      "length_bytes": 4,
+      "before_hex": "2c94bf01",
+      "after_hex": "406d1a05"
+    },
+    {
+      "file_offset": "0xe31e60",
+      "length_bytes": 4,
+      "before_hex": "2c94c201",
+      "after_hex": "606d1a05"
+    },
+    {
+      "file_offset": "0xe31e78",
+      "length_bytes": 4,
+      "before_hex": "90bbbc01",
+      "after_hex": "a06d1a05"
+    },
+    {
+      "file_offset": "0xe3e048",
+      "length_bytes": 3,
+      "before_hex": "b881a7",
+      "after_hex": "70b9a6"
+    },
+    {
+      "file_offset": "0xe3e060",
+      "length_bytes": 1,
+      "before_hex": "c8",
+      "after_hex": "b8"
+    },
+    {
+      "file_offset": "0x1b6bd00",
+      "length_bytes": 4,
+      "before_hex": "016440b9",
+      "after_hex": "2cecd814"
+    },
+    {
+      "file_offset": "0x1e773d8",
+      "length_bytes": 4,
+      "before_hex": "e00200f9",
+      "after_hex": "b2bfcc14"
+    },
+    {
+      "file_offset": "0x1e79508",
+      "length_bytes": 4,
+      "before_hex": "60d640f9",
+      "after_hex": "9eb7cc14"
+    },
+    {
+      "file_offset": "0x34ac3f4",
+      "length_bytes": 4,
+      "before_hex": "d5f1ff97",
+      "after_hex": "9bea7314"
+    },
+    {
+      "file_offset": "0x51a6d00",
+      "length_bytes": 14,
+      "before_hex": "0000000000000000000000000000",
+      "after_hex": "c93702f02941339120fddf881f04"
+    },
+    {
+      "file_offset": "0x51a6d0f",
+      "length_bytes": 9,
+      "before_hex": "000000000000000000",
+      "after_hex": "71e0079f1ac0035fd6"
+    },
+    {
+      "file_offset": "0x51a6d20",
+      "length_bytes": 14,
+      "before_hex": "0000000000000000000000000000",
+      "after_hex": "c93702f02941339120fddf881f04"
+    },
+    {
+      "file_offset": "0x51a6d2f",
+      "length_bytes": 9,
+      "before_hex": "000000000000000000",
+      "after_hex": "71e0179f1ac0035fd6"
+    },
+    {
+      "file_offset": "0x51a6d40",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "1f04"
+    },
+    {
+      "file_offset": "0x51a6d43",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "71a8"
+    },
+    {
+      "file_offset": "0x51a6d47",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "54"
+    },
+    {
+      "file_offset": "0x51a6d4b",
+      "length_bytes": 13,
+      "before_hex": "00000000000000000000000000",
+      "after_hex": "52c93702f02941339120fd9f88"
+    },
+    {
+      "file_offset": "0x51a6d5a",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "8052c0035fd61fb80f71a0"
+    },
+    {
+      "file_offset": "0x51a6d67",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "541fbc0f71a1"
+    },
+    {
+      "file_offset": "0x51a6d6f",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "5420"
+    },
+    {
+      "file_offset": "0x51a6d72",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "8052f3ffff17"
+    },
+    {
+      "file_offset": "0x51a6d7a",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "8052f1ffff17"
+    },
+    {
+      "file_offset": "0x51a6d82",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "8052c0035fd6"
+    },
+    {
+      "file_offset": "0x51a6d90",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "20"
+    },
+    {
+      "file_offset": "0x51a6d92",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "8052ebffff17"
+    },
+    {
+      "file_offset": "0x51a6da2",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "8052c0035fd6"
+    },
+    {
+      "file_offset": "0x51a6db0",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "4945"
+    },
+    {
+      "file_offset": "0x51a6db3",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "f029c124911f"
+    },
+    {
+      "file_offset": "0x51a6dba",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "09ebe1"
+    },
+    {
+      "file_offset": "0x51a6dbf",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "54f403"
+    },
+    {
+      "file_offset": "0x51a6dc3",
+      "length_bytes": 29,
+      "before_hex": "0000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "aae103152ae00313aa75cd2697e4ffff97ef132717016440b9ca132717"
+    },
+    {
+      "file_offset": "0x51a6de3",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "03050709"
+    },
+    {
+      "file_offset": "0x51a6de9",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "03050709"
+    },
+    {
+      "file_offset": "0x51a6df0",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "03050709"
+    },
+    {
+      "file_offset": "0x51a6df7",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "03050709"
+    },
+    {
+      "file_offset": "0x51a6dfd",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "0305"
+    },
+    {
+      "file_offset": "0x51a6e02",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "030507"
+    },
+    {
+      "file_offset": "0x51a6e07",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "030507"
+    },
+    {
+      "file_offset": "0x51a6e0d",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "030507"
+    },
+    {
+      "file_offset": "0x51a6e12",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "0305"
+    },
+    {
+      "file_offset": "0x51a6e16",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "0305"
+    },
+    {
+      "file_offset": "0x51a6e1a",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "0305"
+    },
+    {
+      "file_offset": "0x51a6e1f",
+      "length_bytes": 28,
+      "before_hex": "00000000000000000000000000000000000000000000000000000000",
+      "after_hex": "03052f7573722f6c69622f6864722f6864722d6c61756e63682e736f"
+    },
+    {
+      "file_offset": "0x51a6e3c",
+      "length_bytes": 24,
+      "before_hex": "000000000000000000000000000000000000000000000000",
+      "after_hex": "6864725f6265666f72655f6674705f7375626d69745f7632"
+    },
+    {
+      "file_offset": "0x51a6e60",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "ff030ad1e007"
+    },
+    {
+      "file_offset": "0x51a6e67",
+      "length_bytes": 103,
+      "before_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "a9e20f01a9e41702a9e61f03a9e82704a9ea2f05a9ec3706a9ee3f07a9f04708a9f24f09a9e00706ade20f07ade41708ade61f09adf0470aadf24f0badf4570cadf65f0dadf8670eadfa6f0fadfc7710adfe7f11ad03423bd504443bd525443bd5e3130aa9e55b"
+    },
+    {
+      "file_offset": "0x51a6ecf",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "f9831240b9030a"
+    },
+    {
+      "file_offset": "0x51a6ed7",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "35a3c24fb97f20"
+    },
+    {
+      "file_offset": "0x51a6edf",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "71a109"
+    },
+    {
+      "file_offset": "0x51a6ee3",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "544266019042a0339143"
+    },
+    {
+      "file_offset": "0x51a6eee",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "40b97f20"
+    },
+    {
+      "file_offset": "0x51a6ef3",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "710109"
+    },
+    {
+      "file_offset": "0x51a6ef7",
+      "length_bytes": 15,
+      "before_hex": "000000000000000000000000000000",
+      "after_hex": "54c23702f04240339143fcdf887f04"
+    },
+    {
+      "file_offset": "0x51a6f07",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "716108"
+    },
+    {
+      "file_offset": "0x51a6f0b",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "54226601d042e0269143"
+    },
+    {
+      "file_offset": "0x51a6f16",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "40b97f"
+    },
+    {
+      "file_offset": "0x51a6f1b",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "71c107"
+    },
+    {
+      "file_offset": "0x51a6f1f",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "54226601d042802a9143"
+    },
+    {
+      "file_offset": "0x51a6f2a",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "40b97f"
+    },
+    {
+      "file_offset": "0x51a6f2f",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "712107"
+    },
+    {
+      "file_offset": "0x51a6f33",
+      "length_bytes": 26,
+      "before_hex": "0000000000000000000000000000000000000000000000000000",
+      "after_hex": "541f2003d51f2003d51f2003d51f2003d51f2003d51f2003d503"
+    },
+    {
+      "file_offset": "0x51a6f4e",
+      "length_bytes": 35,
+      "before_hex": "0000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "80521f2003d51f2003d51f2003d51f2003d51f2003d51f2003d51f2003d51f2003d524"
+    },
+    {
+      "file_offset": "0x51a6f72",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "40f90405"
+    },
+    {
+      "file_offset": "0x51a6f77",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "b485"
+    },
+    {
+      "file_offset": "0x51a6f7a",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "40b9a504"
+    },
+    {
+      "file_offset": "0x51a6f7f",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "51bf0c"
+    },
+    {
+      "file_offset": "0x51a6f83",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "718804"
+    },
+    {
+      "file_offset": "0x51a6f87",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "544266019042a03b9145"
+    },
+    {
+      "file_offset": "0x51a6f92",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "40b9bf04"
+    },
+    {
+      "file_offset": "0x51a6f97",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "71e803"
+    },
+    {
+      "file_offset": "0x51a6f9b",
+      "length_bytes": 22,
+      "before_hex": "00000000000000000000000000000000000000000000",
+      "after_hex": "54e34302b9e54702b9e42701f9c23702f04280339149"
+    },
+    {
+      "file_offset": "0x51a6fb2",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "40f94902"
+    },
+    {
+      "file_offset": "0x51a6fb7",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "b5"
+    },
+    {
+      "file_offset": "0x51a6fbb",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "90"
+    },
+    {
+      "file_offset": "0x51a6fbd",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "84389141"
+    },
+    {
+      "file_offset": "0x51a6fc2",
+      "length_bytes": 8,
+      "before_hex": "0000000000000000",
+      "after_hex": "805233dd12976002"
+    },
+    {
+      "file_offset": "0x51a6fcb",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "b4e02b01f901"
+    },
+    {
+      "file_offset": "0x51a6fd3",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "9021f038910ede129780"
+    },
+    {
+      "file_offset": "0x51a6fdf",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "b5e02b41f9cbe112970b"
+    },
+    {
+      "file_offset": "0x51a6feb",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "14e903"
+    },
+    {
+      "file_offset": "0x51a6fef",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "aac23702f04280339149"
+    },
+    {
+      "file_offset": "0x51a6ffb",
+      "length_bytes": 155,
+      "before_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "f9e04342b9e14742b9e22741f9c33702d063a0339120013fd6e3134aa9e55b40f903421bd504441bd525441bd5e00740a9e20f41a9e41742a9e61f43a9e82744a9ea2f45a9ec3746a9ee3f47a9f04748a9f24f49a9e00746ade20f47ade41748ade61f49adf0474aadf24f4badf4574cadf65f4dadf8674eadfa6f4fadfc7750adfe7f51adff030a913e18ffb0dee30f91af068c17ff830bd1e007"
+    },
+    {
+      "file_offset": "0x51a7097",
+      "length_bytes": 119,
+      "before_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "a9e20f01a9e41702a9e61f03a9e82704a9ea2f05a9ec3706a9ee3f07a9f04708a9f24f09a9e00706ade20f07ade41708ade61f09adf0470aadf24f0badf4570cadf65f0dadf8670eadfa6f0fadfc7710adfe7f11ade82713adea2f14adec3715adee3f16ad03423bd504443bd525443bd5e3130aa9e55b"
+    },
+    {
+      "file_offset": "0x51a710f",
+      "length_bytes": 14,
+      "before_hex": "0000000000000000000000000000",
+      "after_hex": "f9fe2301f960d640f961e640f91f"
+    },
+    {
+      "file_offset": "0x51a711e",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "01eba107"
+    },
+    {
+      "file_offset": "0x51a7123",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "5460ea41b91fdc12714107"
+    },
+    {
+      "file_offset": "0x51a712f",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "54c83702d0088133910721"
+    },
+    {
+      "file_offset": "0x51a713b",
+      "length_bytes": 15,
+      "before_hex": "000000000000000000000000000000",
+      "after_hex": "91e6fcdfc8070940f9052140b92503"
+    },
+    {
+      "file_offset": "0x51a714b",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "34040d40f99f"
+    },
+    {
+      "file_offset": "0x51a7152",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "13eb0106"
+    },
+    {
+      "file_offset": "0x51a7157",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "54bf08"
+    },
+    {
+      "file_offset": "0x51a715b",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "716102"
+    },
+    {
+      "file_offset": "0x51a715f",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "54604a43b91ff80b710102"
+    },
+    {
+      "file_offset": "0x51a716b",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "54609a41f9c001"
+    },
+    {
+      "file_offset": "0x51a7173",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "b4"
+    },
+    {
+      "file_offset": "0x51a7176",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "40f9010101911f"
+    },
+    {
+      "file_offset": "0x51a717e",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "01eb4101"
+    },
+    {
+      "file_offset": "0x51a7183",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "54df"
+    },
+    {
+      "file_offset": "0x51a7186",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "07eb6004"
+    },
+    {
+      "file_offset": "0x51a718b",
+      "length_bytes": 19,
+      "before_hex": "00000000000000000000000000000000000000",
+      "after_hex": "54c05f8052e04b02b9e00313aae12309911f21"
+    },
+    {
+      "file_offset": "0x51a719f",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "b99bf62b971c"
+    },
+    {
+      "file_offset": "0x51a71a7",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "141f21"
+    },
+    {
+      "file_offset": "0x51a71ab",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "b94603"
+    },
+    {
+      "file_offset": "0x51a71af",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "36df"
+    },
+    {
+      "file_offset": "0x51a71b2",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "07eb"
+    },
+    {
+      "file_offset": "0x51a71b5",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "03"
+    },
+    {
+      "file_offset": "0x51a71b7",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "54604a43b965"
+    },
+    {
+      "file_offset": "0x51a71bf",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "94a102"
+    },
+    {
+      "file_offset": "0x51a71c3",
+      "length_bytes": 15,
+      "before_hex": "000000000000000000000000000000",
+      "after_hex": "54614e43b9625243b93fdc12712102"
+    },
+    {
+      "file_offset": "0x51a71d3",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "545fdc1271e101"
+    },
+    {
+      "file_offset": "0x51a71db",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "540609"
+    },
+    {
+      "file_offset": "0x51a71df",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "f9130d"
+    },
+    {
+      "file_offset": "0x51a71e3",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "f921"
+    },
+    {
+      "file_offset": "0x51a71e6",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "80520121"
+    },
+    {
+      "file_offset": "0x51a71eb",
+      "length_bytes": 30,
+      "before_hex": "000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "b9c15f8052e04b02b9e14f02b9e00313aae1230991e2330991e30301aa04"
+    },
+    {
+      "file_offset": "0x51a720a",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "805205"
+    },
+    {
+      "file_offset": "0x51a720e",
+      "length_bytes": 164,
+      "before_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "8052f2423397fe2341f9e3134aa9e55b40f903421bd504441bd525441bd5e82753adea2f54adec3755adee3f56ade00740a9e20f41a9e41742a9e61f43a9e82744a9ea2f45a9ec3746a9ee3f47a9f04748a9f24f49a9e00746ade20f47ade41748ade61f49adf0474aadf24f4badf4574cadf65f4dadf8674eadfa6f4fadfc7750adfe7f51adff830b9160d640f99c483317f047bea9e82701a9d0c20c91100217ca1004"
+    },
+    {
+      "file_offset": "0x51a72b3",
+      "length_bytes": 15,
+      "before_hex": "000000000000000000000000000000",
+      "after_hex": "b5700240b9c85f80521002084a9003"
+    },
+    {
+      "file_offset": "0x51a72c3",
+      "length_bytes": 19,
+      "before_hex": "00000000000000000000000000000000000000",
+      "after_hex": "35d03702d010823391110e40f9310216caf102"
+    },
+    {
+      "file_offset": "0x51a72d7",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "b5112240b93106"
+    },
+    {
+      "file_offset": "0x51a72df",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "519102"
+    },
+    {
+      "file_offset": "0x51a72e3",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "35b14b"
+    },
+    {
+      "file_offset": "0x51a72e7",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "903102"
+    },
+    {
+      "file_offset": "0x51a72eb",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "91310201ca1102"
+    },
+    {
+      "file_offset": "0x51a72f3",
+      "length_bytes": 19,
+      "before_hex": "00000000000000000000000000000000000000",
+      "after_hex": "b528247fa9082603a9282440a9082604a9e801"
+    },
+    {
+      "file_offset": "0x51a7307",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "10290c40f9082605a9c801"
+    },
+    {
+      "file_offset": "0x51a7313",
+      "length_bytes": 18,
+      "before_hex": "000000000000000000000000000000000000",
+      "after_hex": "10082206a9282443a9082607a90102019101"
+    },
+    {
+      "file_offset": "0x51a7327",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "f951"
+    },
+    {
+      "file_offset": "0x51a732a",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "80521122"
+    },
+    {
+      "file_offset": "0x51a732f",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "b9e82741a9f047c2a8e002"
+    },
+    {
+      "file_offset": "0x51a733b",
+      "length_bytes": 5,
+      "before_hex": "0000000000",
+      "after_hex": "f928403317"
+    },
+    {
+      "file_offset": "0x51a7342",
+      "length_bytes": 10,
+      "before_hex": "00000000000000000000",
+      "after_hex": "8052c0035fd6c0035fd6"
+    },
+    {
+      "file_offset": "0x51a7350",
+      "length_bytes": 5,
+      "before_hex": "0000000000",
+      "after_hex": "1fdc1271a2"
+    },
+    {
+      "file_offset": "0x51a7357",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "541ff80b7160"
+    },
+    {
+      "file_offset": "0x51a735f",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "541f"
+    },
+    {
+      "file_offset": "0x51a7363",
+      "length_bytes": 6,
+      "before_hex": "000000000000",
+      "after_hex": "6bc0035fd631"
+    },
+    {
+      "file_offset": "0x51a736a",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "80523f02"
+    },
+    {
+      "file_offset": "0x51a736f",
+      "length_bytes": 5,
+      "before_hex": "0000000000",
+      "after_hex": "71c0035fd6"
+    },
+    {
+      "file_offset": "0x51a7380",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "ffc3"
+    },
+    {
+      "file_offset": "0x51a7383",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "d1ee3f"
+    },
+    {
+      "file_offset": "0x51a7387",
+      "length_bytes": 11,
+      "before_hex": "0000000000000000000000",
+      "after_hex": "a9f04701a90e423bd5ee13"
+    },
+    {
+      "file_offset": "0x51a7393",
+      "length_bytes": 15,
+      "before_hex": "000000000000000000000000000000",
+      "after_hex": "f9d03702d0108233910f0640f9ef03"
+    },
+    {
+      "file_offset": "0x51a73a3",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "360e2640b9ce05"
+    },
+    {
+      "file_offset": "0x51a73ab",
+      "length_bytes": 3,
+      "before_hex": "000000",
+      "after_hex": "110e26"
+    },
+    {
+      "file_offset": "0x51a73af",
+      "length_bytes": 7,
+      "before_hex": "00000000000000",
+      "after_hex": "b96e4a43b90e2a"
+    },
+    {
+      "file_offset": "0x51a73b7",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "b911"
+    },
+    {
+      "file_offset": "0x51a73ba",
+      "length_bytes": 96,
+      "before_hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after_hex": "8052dfdd1271ef379f1a31020f2adff90b71ef179f1a31060f2a6ed640f96fe640f9df010febef079f1a310a0f2a6eea41b9dfdd1271ef079f1a310e0f2a6e4e43b9dfdd1271ef079f1a31120f2a6e5243b9dfdd1271ef079f1a31160f2a112e"
+    },
+    {
+      "file_offset": "0x51a741b",
+      "length_bytes": 19,
+      "before_hex": "00000000000000000000000000000000000000",
+      "after_hex": "b9ee1340f90e421bd5ee3f40a9f04741a9ffc3"
+    },
+    {
+      "file_offset": "0x51a742f",
+      "length_bytes": 5,
+      "before_hex": "0000000000",
+      "after_hex": "9118ffff17"
+    },
+    {
+      "file_offset": "0x59d7948",
+      "length_bytes": 3,
+      "before_hex": "968800",
+      "after_hex": "6a6e1c"
+    },
+    {
+      "file_offset": "0x59d796a",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "01"
+    },
+    {
+      "file_offset": "0x59d7980",
+      "length_bytes": 8,
+      "before_hex": "fa4a0002034b0002",
+      "after_hex": "ffffffffffffffff"
+    },
+    {
+      "file_offset": "0x59d799c",
+      "length_bytes": 2,
+      "before_hex": "df05",
+      "after_hex": "9e37"
+    },
+    {
+      "file_offset": "0x59d79d0",
+      "length_bytes": 4,
+      "before_hex": "00bcbc01",
+      "after_hex": "a06d1a05"
+    },
+    {
+      "file_offset": "0x59d7a00",
+      "length_bytes": 3,
+      "before_hex": "958800",
+      "after_hex": "6a6e1c"
+    },
+    {
+      "file_offset": "0x59d7a22",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "01"
+    },
+    {
+      "file_offset": "0x59d7a38",
+      "length_bytes": 8,
+      "before_hex": "024b0002044b0002",
+      "after_hex": "ffffffffffffffff"
+    },
+    {
+      "file_offset": "0x59d7a54",
+      "length_bytes": 2,
+      "before_hex": "df05",
+      "after_hex": "9e37"
+    },
+    {
+      "file_offset": "0x59d7a88",
+      "length_bytes": 4,
+      "before_hex": "c8bbbc01",
+      "after_hex": "a06d1a05"
+    },
+    {
+      "file_offset": "0x5a41944",
+      "length_bytes": 1,
+      "before_hex": "35",
+      "after_hex": "1c"
+    },
+    {
+      "file_offset": "0x5a41948",
+      "length_bytes": 1,
+      "before_hex": "a2",
+      "after_hex": "01"
+    },
+    {
+      "file_offset": "0x5a4194a",
+      "length_bytes": 3,
+      "before_hex": "1602a3",
+      "after_hex": "002001"
+    },
+    {
+      "file_offset": "0x5a4194e",
+      "length_bytes": 4,
+      "before_hex": "1602de00",
+      "after_hex": "0020e102"
+    },
+    {
+      "file_offset": "0x5a41954",
+      "length_bytes": 2,
+      "before_hex": "de00",
+      "after_hex": "b704"
+    },
+    {
+      "file_offset": "0x5a4195a",
+      "length_bytes": 1,
+      "before_hex": "01",
+      "after_hex": "00"
+    },
+    {
+      "file_offset": "0x5a4196e",
+      "length_bytes": 1,
+      "before_hex": "00",
+      "after_hex": "01"
+    },
+    {
+      "file_offset": "0x5a41990",
+      "length_bytes": 6,
+      "before_hex": "fb4a0002df05",
+      "after_hex": "ffffffff9e37"
+    },
+    {
+      "file_offset": "0x5a41998",
+      "length_bytes": 2,
+      "before_hex": "4346",
+      "after_hex": "8639"
+    },
+    {
+      "file_offset": "0x5a419a8",
+      "length_bytes": 4,
+      "before_hex": "38bcbc01",
+      "after_hex": "006d1a05"
+    },
+    {
+      "file_offset": "0x5a419b0",
+      "length_bytes": 4,
+      "before_hex": "2c94bf01",
+      "after_hex": "406d1a05"
+    },
+    {
+      "file_offset": "0x5a419b8",
+      "length_bytes": 4,
+      "before_hex": "2c94c201",
+      "after_hex": "606d1a05"
+    },
+    {
+      "file_offset": "0x5a419d8",
+      "length_bytes": 4,
+      "before_hex": "90bbbc01",
+      "after_hex": "a06d1a05"
+    },
+    {
+      "file_offset": "0x5a419ec",
+      "length_bytes": 2,
+      "before_hex": "810b",
+      "after_hex": "1c01"
+    },
+    {
+      "file_offset": "0x5a5b8d8",
+      "length_bytes": 1,
+      "before_hex": "08",
+      "after_hex": "09"
+    },
+    {
+      "file_offset": "0x5a5b968",
+      "length_bytes": 2,
+      "before_hex": "0000",
+      "after_hex": "3701"
+    },
+    {
+      "file_offset": "0x5a5b970",
+      "length_bytes": 4,
+      "before_hex": "00000000",
+      "after_hex": "3019a505"
+    },
+    {
+      "file_offset": "0x5a681a0",
+      "length_bytes": 1,
+      "before_hex": "02",
+      "after_hex": "01"
+    },
+    {
+      "file_offset": "0x5a681b0",
+      "length_bytes": 1,
+      "before_hex": "37",
+      "after_hex": "38"
+    },
+    {
+      "file_offset": "0x5a681b8",
+      "length_bytes": 3,
+      "before_hex": "3019a5",
+      "after_hex": "50ddaa"
+    },
+    {
+      "file_offset": "0x5a681c0",
+      "length_bytes": 2,
+      "before_hex": "3801",
+      "after_hex": "0000"
+    },
+    {
+      "file_offset": "0x5a681c8",
+      "length_bytes": 4,
+      "before_hex": "50ddaa05",
+      "after_hex": "00000000"
+    },
+    {
+      "file_offset": "0x5f54708",
+      "length_bytes": 1,
+      "before_hex": "18",
+      "after_hex": "a8"
+    }
+  ]
+}
