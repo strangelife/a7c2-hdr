@@ -15,6 +15,8 @@ Sony A7C II（ILCE-7CM2）2.01 固件上的 HDR 机内合成研究：将同一�
 
 ## 版本选择
 
+**[2026-12-14 · HDR 菜单格式门控与灰显原因弹窗](versions/2026-12-14-menu-reason/README.md)** 在子菜单与机内帮助版的基础上，修正并接入真实 A7C II 格式属性门控（`0x7E6C8F0` 文件格式与 `0x7E6C918` RAW 文件类型），非「RAW + 未压缩」时自动灰显并清零 HDR 开关；点击灰显项时与原厂「HLG静态影像」一致弹出具体配置错误提示（复用原厂文件格式弹窗，并补充 6 个自定义 RAW 文件类型／兜底 caution 条目与 `.uxc` 文本）。本版提供[更新的中文语言包](versions/2026-12-14-menu-reason/usr/share/app/string_simplifiedchinese_f.uxc)、[AP 增量差异](versions/2026-12-14-menu-reason/appfw-changes.md)与离线仿真校验数据，其余配套模块沿用上一版。
+
 **[2026-12-14 · HDR 合成子菜单与机内帮助](versions/2026-12-14-menu-help/README.md)** 已通过项目维护者的虚拟机测试。进入「拍摄 → 拍摄模式 → 阶段曝光设置 → HDR合成」，可分别控制 HDR 合成、去鬼影和自动对齐。选中任一开关后按垃圾桶键可查看对应说明。本版提供[四个更新的配套文件](versions/2026-12-14-menu-help/README.md#相对上一版的变化)、AP 差异和校验数据，尚无新版实机验收记录。
 
 **[2026-12-01 · 缓存／共享通道版](versions/2026-12-01-cache-shared/README.md)** 收录五个配套文件及 AP 差异。下列实机计时仅适用于此版。

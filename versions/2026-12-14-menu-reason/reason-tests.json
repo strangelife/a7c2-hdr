@@ -1,0 +1,11 @@
+{
+  "cases": 30,
+  "hardware": false,
+  "verified_chain": [
+    "0x1b64644 (greyed item click)",
+    "0x1b64700 -> reason_hook",
+    "0x1882f70 (setCaution)",
+    "0x1882c7c (getCautionDisplayInfo -> string tuple)",
+    "HLG passthrough (0x5a356c8 -> vtable[+0x00] with prop_id 0x596)"
+  ]
+}
