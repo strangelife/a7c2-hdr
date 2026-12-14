@@ -2,7 +2,7 @@
 
 [项目首页](../../README.md) · [上一版](../2026-12-01-cache-shared/README.md) · [AP 修改说明](appfw-changes.md) · [文件校验清单](manifest.json)
 
-适用研究环境为 Sony α7C II（ILCE-7CM2）2.01。项目维护者反馈本版菜单在虚拟机中测试正常。本次仅发布研究文档和核对数据，不含新版二进制文件。
+适用研究环境为 Sony α7C II（ILCE-7CM2）2.01。项目维护者反馈本版菜单在虚拟机中测试正常。本目录提供四个更新的配套文件。启动模块沿用上一版，AP 主程序仅提供[增量差异](appfw-delta.json)。
 
 > [!WARNING]
 > 本项目为非官方研究，与索尼无隶属或授权关系。早期双菜单实验曾出现相机无法启动的情况。虚拟机通过不能保证实机可启动、可恢复或能安全完成合成。修改设备可能造成数据丢失、维修费用或保修受影响。
@@ -41,13 +41,13 @@
 | 文件 | 版本关系与用途 |
 | --- | --- |
 | appFw.so | 新增子页、确认与返回处理、开关读写和帮助引用 |
-| string_simplifiedchinese_f.uxc | 新增标题及帮助文字，需与本版 AP 配套 |
-| sd-server.so | 读取对齐和去鬼影状态，构造本次合成参数 |
-| hdr-arw | 根据参数执行或跳过相应处理 |
-| hdr-file-bridge.so | 配套文件桥接模块，摘要与上一版不同 |
-| hdr-launch.so | 沿用上一版，摘要相同 |
+| [string_simplifiedchinese_f.uxc](usr/share/app/string_simplifiedchinese_f.uxc) | 新增标题及帮助文字，需与本版 AP 配套 |
+| [sd-server.so](usr/lib/hdr/sd-server.so) | 读取对齐和去鬼影状态，构造本次合成参数 |
+| [hdr-arw](usr/bin/hdr/hdr-arw) | 根据参数执行或跳过相应处理 |
+| [hdr-file-bridge.so](usr/lib/hdr/hdr-file-bridge.so) | 配套文件桥接模块，摘要与上一版不同 |
+| [hdr-launch.so](../2026-12-01-cache-shared/usr/lib/hdr/hdr-launch.so) | 沿用上一版，摘要相同 |
 
-[校验清单](manifest.json)包含六个本地参考文件的路径、字节数和 SHA-256。旧版目录中的配套文件不能整套代替新版。仅靠 AP 差异无法组成完整可运行版本。
+[校验清单](manifest.json)包含六个本地参考文件的路径、字节数和 SHA-256。included 为 true 的四项收录在本目录。请使用本版中文资源与本版 AP 配对。仅 hdr-launch.so 沿用旧版。[第三方许可](third-party/libjpeg-turbo/LICENSE.md)随附。仅靠 AP 差异无法组成完整可运行版本。
 
 ## 验证范围
 

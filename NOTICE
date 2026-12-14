@@ -1,6 +1,6 @@
 A7C2 HDR 文档来源说明
 
-本仓库包含研究说明、选择性脱敏数据、A7C II 2.01 的五个配套文件和 appFw.so 的 HDR 变更记录。
+本仓库包含研究说明、选择性脱敏数据、A7C II 2.01 的各版本配套文件和 appFw.so 的 HDR 变更记录。
 简体中文 UXC 资源和差异记录中的 Sony 原有内容，相关权利归原权利人。
 本项目的非商业许可适用于有权授权的原创部分。
 hdr-arw 使用 libjpeg-turbo。随附许可见版本目录的 third-party/libjpeg-turbo。

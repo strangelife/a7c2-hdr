@@ -1,43 +1,49 @@
 {
   "version": "2026-12-14-menu-help",
   "hardware_verified": false,
-  "binaries_included": false,
+  "binaries_included": true,
   "files": [
     {
       "path": "/usr/bin/hdr/hdr-arw",
       "bytes": 714608,
       "sha256": "6009d4c2da90a11135579fdea7fd54cd6d749d64aa61ab585bccb4b5612eaf3d",
-      "changed": true
+      "changed": true,
+      "included": true
     },
     {
       "path": "/usr/lib/appFw.so",
       "bytes": 99960744,
       "sha256": "d213819466098558ba83287e61d771f0bf138c60adb5a0eec8f1e41457fe29ef",
-      "changed": true
+      "changed": true,
+      "included": false
     },
     {
       "path": "/usr/lib/hdr/hdr-file-bridge.so",
       "bytes": 60232,
       "sha256": "391d5e09fc771a1f30798f7a548a8162ca6b58c91545502fa99f5732b15f202f",
-      "changed": true
+      "changed": true,
+      "included": true
     },
     {
       "path": "/usr/lib/hdr/hdr-launch.so",
       "bytes": 49704,
       "sha256": "8f0499b4caa54a519da5e821baa5fcc8190ea86a370d52b64fff633dfbcd5342",
-      "changed": false
+      "changed": false,
+      "included": false
     },
     {
       "path": "/usr/lib/hdr/sd-server.so",
       "bytes": 199528,
       "sha256": "1a2a8af1759b5714c4854a75596dcd12f85a5f8f0baf8cc2f95a56064b1382bb",
-      "changed": true
+      "changed": true,
+      "included": true
     },
     {
       "path": "/usr/share/app/string_simplifiedchinese_f.uxc",
       "bytes": 126436,
       "sha256": "96253feb34161fd6e3b22e1c3b71baa9fa57662aa341a4695d0975acbb133442",
-      "changed": true
+      "changed": true,
+      "included": true
     }
   ]
 }
