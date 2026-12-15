@@ -1,7 +1,0 @@
-{
-  "hardware_test": false,
-  "actual_aarch64": true,
-  "capture_gate_cases": 78,
-  "progress_ui_cases": 32,
-  "fixtures": "Native queue, loader, UI context and scheduling services are simulated"
-}

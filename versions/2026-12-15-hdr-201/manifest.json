@@ -1,11 +1,13 @@
 {
+  "version": "v2026.12.15-hdr-201-r2",
+  "vm_201": "maintainer confirmed startup",
   "model": "ILCE-7CM2",
   "firmware": "2.01",
   "hardware_test": false,
   "patches": {
     "from-menu-reason": {
       "baseline_sha256": "8bd9b0277fa1dd7cca27ed65673fe3baf6c1eb0cfcdb05fbbd7f560a1e14712c",
-      "result_sha256": "0d436875c17255421cd7a37cc86854ccf75650fbd07ca7d785223c8d4fc881a4",
+      "result_sha256": "53b497e9752f6c379ae4045ff90bcadc373dd6076c4b6c5833eae9e1a10bf156",
       "input_bytes": 99960744,
       "output_bytes": 100026280,
       "insert_zero_bytes": {
@@ -17,7 +19,7 @@
     },
     "from-pre-hdr": {
       "baseline_sha256": "c57b9830ceede99a0fc2ad52540df1df05ea26b3c0480e8425646a6d52eadc9b",
-      "result_sha256": "0d436875c17255421cd7a37cc86854ccf75650fbd07ca7d785223c8d4fc881a4",
+      "result_sha256": "53b497e9752f6c379ae4045ff90bcadc373dd6076c4b6c5833eae9e1a10bf156",
       "input_bytes": 99960744,
       "output_bytes": 100026280,
       "insert_zero_bytes": {
@@ -27,29 +29,29 @@
       "changed_bytes_after_insertion": 3460,
       "range_count": 527
     },
-    "from-420": {
-      "baseline_sha256": "d1db53751fb867a3dd58b34e95f2fa8956dd04a05546406f24f48640af97a06a",
-      "result_sha256": "378c6c8e73742e402754d02a74b4aa8135a6b6eb8ba40b8fcaba1e4c98732a7a",
-      "input_bytes": 99960744,
+    "upgrade-201": {
+      "baseline_sha256": "0d436875c17255421cd7a37cc86854ccf75650fbd07ca7d785223c8d4fc881a4",
+      "result_sha256": "53b497e9752f6c379ae4045ff90bcadc373dd6076c4b6c5833eae9e1a10bf156",
+      "input_bytes": 100026280,
       "output_bytes": 100026280,
       "insert_zero_bytes": {
         "file_offset": "0x51a7718",
-        "length": 65536
+        "length": 0
       },
-      "changed_bytes_after_insertion": 3459,
-      "range_count": 527
+      "changed_bytes_after_insertion": 4054,
+      "range_count": 347
     }
   },
   "files": {
     "usr/lib/hdr/sd-server.so": {
       "changed": true,
-      "sha256": "93399b581041fefa75785bd5a501fdca781f7de574693762697d701a4234b54e",
-      "source": "versions/2026-12-15-hdr-420/usr/lib/hdr/sd-server.so"
+      "sha256": "55bc41ad29b5d8c3f2b3ba1d5917fea54d8d306f0a3235855120ec55f27e620a",
+      "source": "versions/2026-12-15-hdr-201/usr/lib/hdr/sd-server.so"
     },
     "usr/share/app/string_simplifiedchinese_f.uxc": {
       "changed": true,
       "sha256": "e2f7d6880ae5d7dbba3d9664e1893f6b477ef07e4c03ddb0bb9e758a2b09a0a5",
-      "source": "versions/2026-12-15-hdr-420/usr/share/app/string_simplifiedchinese_f.uxc"
+      "source": "versions/2026-12-15-hdr-201/usr/share/app/string_simplifiedchinese_f.uxc"
     },
     "usr/bin/hdr/hdr-arw": {
       "changed": false,

@@ -1,9 +1,0 @@
-{
-  "cases": 320,
-  "hardware": false,
-  "fixtures": [
-    "model values",
-    "menu lookup",
-    "stop at original notifier"
-  ]
-}
