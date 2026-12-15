@@ -1,0 +1,54 @@
+{
+  "hardware": false,
+  "probe_sha256": "b5c3a0ef4cb7063bca7bfb9a1f12dc275ea99f8fffc715ba204ff7c72fa0d897",
+  "checks": [
+    {
+      "master": 0,
+      "align": 0,
+      "deghost": 0,
+      "probe": 1
+    },
+    {
+      "master": 0,
+      "align": 1,
+      "deghost": 0,
+      "probe": 3
+    },
+    {
+      "master": 0,
+      "align": 0,
+      "deghost": 1,
+      "probe": 5
+    },
+    {
+      "master": 0,
+      "align": 1,
+      "deghost": 1,
+      "probe": 7
+    },
+    {
+      "master": 1,
+      "align": 0,
+      "deghost": 0,
+      "probe": 1
+    },
+    {
+      "master": 1,
+      "align": 1,
+      "deghost": 0,
+      "probe": 3
+    },
+    {
+      "master": 1,
+      "align": 0,
+      "deghost": 1,
+      "probe": 5
+    },
+    {
+      "master": 1,
+      "align": 1,
+      "deghost": 1,
+      "probe": 7
+    }
+  ]
+}
