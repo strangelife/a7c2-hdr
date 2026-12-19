@@ -1,0 +1,18 @@
+{
+  "version": "2.4",
+  "previous": "2026-12-15-hdr-201",
+  "model": "ILCE-7CM2",
+  "firmware": "2.01",
+  "architecture": "aarch64",
+  "on_camera_verified": false,
+  "files": {
+    "usr/bin/hdr/hdr-arw": {
+      "bytes": 726248,
+      "sha256": "f64286675cb12e1905c327e3f19ea7f6d2a1d0075ff80f6ec69fc65ce19cf242"
+    },
+    "usr/lib/hdr/sd-server.so": {
+      "bytes": 201984,
+      "sha256": "90b362d28533b9a01569a6595e6ff16a16feb12df49ae04afa9d635d722b4d27"
+    }
+  }
+}

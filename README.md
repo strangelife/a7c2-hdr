@@ -15,6 +15,8 @@ Sony A7C II（ILCE-7CM2）2.01 固件上的 HDR 机内合成研究：将同一�
 
 ## 版本选择
 
+**[2026-12-18 V2.4 · 2.01 独立版 HDR 合成与启动兼容性更新](versions/2026-12-18-hdr-v24/README.md)**　接续 2026-12-15 R2。配套更新 `hdr-arw` 和 `sd-server.so`，改善细密纹理伪色，补齐双光源色彩矩阵。沿用 R2 的 AP、菜单和状态地址。已完成离线检查，尚未进行 V2.4 实机验证。
+
 **[2026-12-15 R2 · 2.01 独立版 HDR 地址调整](versions/2026-12-15-hdr-201/README.md)**　维护者已在 2.01 虚拟机确认独立运行。HDR 的代码和状态内存已避开 A7C2_TOOLs 4.2 的已知占用区域，方便后续适配。本版只提供 2.01 独立版。
 
 **[2026-12-14 · HDR 菜单格式门控与灰显原因弹窗](versions/2026-12-14-menu-reason/README.md)** 在子菜单与机内帮助版的基础上，修正并接入真实 A7C II 格式属性门控（`0x7E6C8F0` 文件格式与 `0x7E6C918` RAW 文件类型），非「RAW + 未压缩」时自动灰显并清零 HDR 开关；点击灰显项时与原厂「HLG静态影像」一致弹出具体配置错误提示（复用原厂文件格式弹窗，并补充 6 个自定义 RAW 文件类型／兜底 caution 条目与 `.uxc` 文本）。本版提供[更新的中文语言包](versions/2026-12-14-menu-reason/usr/share/app/string_simplifiedchinese_f.uxc)、[AP 增量差异](versions/2026-12-14-menu-reason/appfw-changes.md)与离线仿真校验数据，其余配套模块沿用上一版。
